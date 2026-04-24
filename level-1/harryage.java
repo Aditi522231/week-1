@@ -1,9 +1,10 @@
 public class harryage{
    
+    public class distanceconverter {
     public static void main(String[] args) {
-        int birthYear = 2000;
-        int currentYear = 2024;
-        int age = currentYear - birthYear;
- System.out.println("Harry's age in 2024 is " + age);
+        double kilometers = 10.8;
+        double miles = kilometers / 1.6; // Using the hint: 1 km = 1.6 miles, so miles = km / 1.6
+        System.out.println("The distance 10.8 km in miles is " + miles);
     }
+
 }
